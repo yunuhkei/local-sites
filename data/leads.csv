@@ -26,7 +26,7 @@ osm-node-10240496610,Nail Love II,Nail salon,"7926 West Capitol Drive, Milwaukee
 osm-node-10707532947,Bentleys Petstuff,Pet grooming,"4165 North Oakland Avenue, Shorewood, WI 53211",,,new,2026-11-04,43.0932522,-87.8877173,,,,,2023-03-03,5.8,10.1
 osm-node-10707532949,Buttermint Fine Dining & Cocktails,Restaurant,"4195 North Oakland Avenue, Shorewood, WI 53211",,,new,2026-11-04,43.0933973,-87.8877059,,,,,2023-03-03,5.8,13.1
 osm-node-10980991466,Miss Molly's Cafe and Pastry Shop,Cafe,"9201 West Center Street, Milwaukee",,,new,2026-11-04,43.0675889,-88.0278073,,,"sandwich, coffee shop, dessert",,2023-06-16,3.2,14.1
-osm-node-11217077778,Jilly's Car Wash,Car wash,"10829 North Port Washington Road, Mequon, 53092",,,new,2026-11-04,43.2150788,-87.9248685,,,,,2023-11-15,8.2,8.2
+osm-node-11217077778,Jilly's Car Wash,Car wash,"10829 North Port Washington Road, Mequon, 53092",,,new,2026-11-04,43.2150788,-87.9248685,,,,,2023-11-15,8.2,6.2
 osm-node-11273102351,Cassia Nail Spa,Nail salon,"N89W16853 Appleton Avenue, Menomonee Falls, WI 53051",,,new,2026-11-04,43.1802484,-88.1199094,,,,,2023-10-18,7.8,11.7
 osm-node-11534840817,Plaza Laundry,Laundry / cleaner,"W156N11050 Pilgrim Road, Germantown, WI 53022",,,new,2026-11-04,43.2182977,-88.1019856,,,,Mo-Su 06:00-22:00,2024-02-14,9.1,13.1
 osm-node-12015667758,Teddy Bear Child Care,Daycare,"5140 West Lisbon Avenue, Milwaukee, WI 53210",,,new,2026-11-04,43.0636511,-87.9785264,,,,,2024-06-27,3.4,15.9
@@ -210,3 +210,11 @@ osm-way-1181835021,Hinnawi Meat & Deli,Butcher / meat market,"4731,4737 West Cen
 osm-way-1321881273,Frank's Hand Car Wash,Car wash,"3121 North 36th Street, Milwaukee, WI 53216",,,new,2026-11-04,43.0757269,-87.9588365,,,,,2025-05-15,3.1,14.2
 osm-way-1326264986,Prestige,Dry cleaner,"4425 West Fond Du Lac Avenue, Milwaukee, WI 53216",,,new,2026-11-04,43.0838892,-87.9692034,,,,,2024-10-22,2.4,18.1
 osm-way-1429826089,Wagen Washen,Car wash,"W164N11380 Squire Drive, Germantown, WI 53022",,,new,2026-11-04,43.2242835,-88.112514,,,,24/7,2025-09-23,9.7,9.3
+osm-node-4553883708,Prenasis Hair Gallery,Hair salon,"8229 W Brown Deer Rd, Milwaukee, WI 53223",(414) 368-3422,,new,2026-11-23,43.1762338,-88.0130888,,,,,2026-11-22,4.6,25.5
+osm-node-4988399331,Class Act - Barber/Stylists,Hair salon,"8850 North Port Washington Road, Bayside, WI 53217",(414) 352-9115,,new,2026-11-23,43.1777634,-87.9127809,,classact.angie@gmail.com,,Tu-Sa 08:00-18:00,2026-11-22,6.4,27.3
+osm-node-11534844702,Celestial Day Spa,Beauty salon,"W156N11044 Pilgrim Road, Germantown, WI 53022",(262) 251-8757,,new,2026-11-23,43.2181627,-88.1019835,,,,,2026-11-22,9.1,19.1
+osm-node-12018445115,"Rose Nail, Spa & Lashes",Beauty salon,"5514 West Lisbon Avenue, Milwaukee, WI 53210",(414) 210-3912,,new,2026-11-23,43.0656076,-87.982306,,,,Mo-Sa 09:30-19:00; Su 11:00-16:00,2026-11-22,3.2,29.2
+osm-node-12036065462,Buddy's Pizza,Restaurant,"8950 West Appleton Avenue, Milwaukee, WI 53225",(414) 463-4444,,new,2026-11-23,43.1117565,-88.0240387,,,pizza,Mo-Sa 10:00-23:00; Su 11:00-21:00,2026-11-22,1.2,31.5
+osm-node-12642868854,Crazy Chicken,Fast food / takeout,,(414) 251-1688,,new,2026-11-23,43.0902791,-88.0102512,,,chicken,Mo-Sa 10:00-24:00; Su 10:00-22:00,2026-11-22,1.5,29.3
+osm-node-12645202073,Future Scholar Christian Academy,Daycare,"6401 West Capitol Drive, Milwaukee, WI 53216",(414) 544-3164,,new,2026-11-23,43.0897439,-87.9923838,,,,05:00-24:00,2026-11-22,1.5,29.3
+osm-way-659594362,Silver Spring House,Restaurant,"6655 North Green Bay Avenue, Glendale, WI 53209",(414) 352-3920,,new,2026-11-23,43.138367,-87.9325216,,,,,2026-11-22,3.9,25.3
